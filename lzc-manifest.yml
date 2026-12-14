@@ -7,8 +7,8 @@ application:
       backend: http://fizzy:80
 services:
   fizzy:
-    # upstream: ghcr.io/basecamp/fizzy:sha-b46f0fc@sha256:a4513a648c2ab2158d42ba3e8cba3f933c743f5df832a57c284612e1bfaa6a20
-    image: ghcr.1ms.run/basecamp/fizzy:sha-b46f0fc@sha256:a4513a648c2ab2158d42ba3e8cba3f933c743f5df832a57c284612e1bfaa6a20
+    # upstream: ghcr.io/basecamp/fizzy:sha-5db0bce@sha256:606fc930ff1d1653096a444d86741642dd1e9dafa445cffdd60dddf5dd3db8c6
+    image: ghcr.1ms.run/basecamp/fizzy:sha-5db0bce@sha256:606fc930ff1d1653096a444d86741642dd1e9dafa445cffdd60dddf5dd3db8c6
     user: root
     environment:
       - SECRET_KEY_BASE={{stable_secret "fizzy.secret_key_base"}}
